@@ -1,0 +1,24 @@
+app:
+  id: "7720807906806890505"
+  name: "月汀园·迷踪"
+  slogan: "花轿到来前，在掌中园林寻一条重逢的路"
+  description: "【PICO Space Program 参赛作品】婚期将至，铁匠江砚被囚，绾月困在深院。你化身阿汀，沿着灯影寻找铜钥匙，绕开桥上的守卫，替两人备好远行的马车。伸手在桌上安放月汀园，推门入园，捏起账册寻找线索。迷路时握拳俯瞰全园，张开手再回到花间小径。"
+  tags: [ vibelab_server_vibe_app_tag_strategy ]
+  category: game
+  icon: media/icon.jpg
+  landscape: media/poster.jpg
+  detail_images: [ media/garden.jpg ]
+  videos: []
+version:
+  name: "1.0"
+  notes: "首发版本，包含双手入园教学、自由行走、园林俯瞰、寻物解谜和马车装载。"
+  contact_email: ""
+  review_notes: "请允许手部追踪，在前方空桌上方捏合半秒，张掌推门。右手捏移行走，左手捏移转向，双掌朝自己两秒暂停。无需账号和手柄。"
+build:
+  repo_url: https://github.com/xinxinmian/Yueting-Garden-Maze
+  repo_visibility: public
+  tech_stack: android_spatial
+  ai_tool: Codex CLI
+  ai_model: GPT-6
+  features: [ hand_tracking, mixed_reality ]
+  teammates: []
